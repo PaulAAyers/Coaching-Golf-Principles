@@ -35,7 +35,7 @@
       background: #fff;
       color: var(--text);
       font-family: "Lato", "Segoe UI", Arial, sans-serif;
-      font-size: 20px;
+      font-size: 1.25rem;
       line-height: 1.6;
     }
 
@@ -49,14 +49,14 @@
 
     .course-header h1 {
       margin: 0;
-      font-size: 42.25px;
+      font-size: 2.64062rem;
       font-weight: 700;
       line-height: 1.185;
     }
 
     .course-header .subtitle {
       margin: 0;
-      font-size: 25px;
+      font-size: 1.5625rem;
       font-weight: 400;
       line-height: 1.32;
     }
@@ -69,7 +69,7 @@
       margin: 0;
       padding: 0 0 26px;
       border-bottom: 1px solid var(--rule);
-      font-size: 36px;
+      font-size: 2.25rem;
       font-weight: 400;
       line-height: 1.3;
     }
@@ -78,14 +78,14 @@
 
     h3 {
       margin: 0;
-      font-size: 32px;
+      font-size: 2rem;
       font-weight: 400;
       line-height: 1.32;
     }
 
     h4 {
       margin: 0;
-      font-size: 26px;
+      font-size: 1.625rem;
       font-weight: 400;
       line-height: 1.4;
     }
@@ -97,7 +97,7 @@
 
     li {
       padding-left: 0;
-      font-size: 20px;
+      font-size: inherit;
       line-height: 1.75;
     }
 
@@ -118,21 +118,21 @@
     cite { font-style: italic; }
 
     @media (max-width: 760px) {
-      body { font-size: 17px; }
+      body { font-size: 1.25rem; }
       .course-header {
         min-height: 0;
         padding: 24px 6% 22px;
       }
       .course-header h1 {
-        font-size: clamp(28px, 5vw, 42px);
+        font-size: clamp(1.75rem, 5vw + .25rem, 2.625rem);
         line-height: 1.2;
       }
-      .course-header .subtitle { font-size: 20px; }
+      .course-header .subtitle { font-size: 1.25rem; }
       main { padding: 35px 6% 70px; }
-      .page-title { font-size: 30px; }
-      h3 { font-size: 25px; }
-      h4 { font-size: 22px; }
-      li { font-size: 17px; line-height: 1.6; }
+      .page-title { font-size: 1.875rem; }
+      h3 { font-size: 1.5625rem; }
+      h4 { font-size: 1.375rem; }
+      li { font-size: inherit; line-height: 1.75; }
       ul { padding-left: 28px; }
     }
 
@@ -147,7 +147,7 @@
     .subsection-heading { margin-top: 18px; }
     .chapter-heading {
       margin: 16px 0 0;
-      font-size: 22px;
+      font-size: 1.375rem;
       font-weight: 400;
       line-height: 1.4;
     }
@@ -168,7 +168,7 @@
     }
     .skip-link:focus { top: 10px; }
     @media (max-width: 760px) {
-      .chapter-heading { font-size: 20px; }
+      .chapter-heading { font-size: 1.25rem; }
       .course-section + .course-section { margin-top: 52px; }
     }
 
@@ -234,7 +234,7 @@
       background: #fff;
       border-bottom: 1px solid #ddd;
       box-shadow: 0 2px 5px rgba(0,0,0,.045);
-      font-size: 16px;
+      font-size: 1rem;
       line-height: 1.35;
     }
     .breadcrumb-trail {
@@ -249,7 +249,7 @@
     .breadcrumb-trail > li {
       margin: 0;
       padding: 0;
-      font-size: 16px;
+      font-size: 1rem;
       line-height: 1.35;
     }
     .breadcrumb-home {
@@ -260,7 +260,7 @@
     .breadcrumb-home:hover { color: #4c0e11; }
     .breadcrumb-separator {
       color: #777;
-      font-size: 21px !important;
+      font-size: 1.3125rem !important;
       font-weight: 400;
       user-select: none;
     }
@@ -287,7 +287,7 @@
       background: #f9f2f2;
       border-color: #942a2c;
     }
-    .breadcrumb-caret { color: #942a2c; font-size: 15px; transition: transform .15s ease; }
+    .breadcrumb-caret { color: #942a2c; font-size: 0.9375rem; transition: transform .15s ease; }
     .breadcrumb-picker[open] .breadcrumb-caret { transform: rotate(180deg); }
     .breadcrumb-panel {
       position: absolute;
@@ -314,7 +314,7 @@
     .breadcrumb-panel .breadcrumb-links li {
       margin: 0;
       padding: 0;
-      font-size: 15px;
+      font-size: 0.9375rem;
       line-height: 1.4;
     }
     .breadcrumb-panel .breadcrumb-links a {
@@ -338,7 +338,7 @@
       margin: 0;
       padding: 13px 16px 2px;
       color: #671b1f;
-      font-size: 14px;
+      font-size: 0.875rem;
       font-weight: 700;
       line-height: 1.4;
     }
@@ -352,9 +352,9 @@
     @media (max-width: 760px) {
       .course-breadcrumb-nav { padding: 8px 5%; }
       .breadcrumb-trail { gap: 5px 7px; }
-      .breadcrumb-trail > li { font-size: 14px; }
+      .breadcrumb-trail > li { font-size: 0.875rem; }
       .breadcrumb-picker > summary { padding: 8px 9px; gap: 5px; }
-      .breadcrumb-home { font-size: 14px; }
+      .breadcrumb-home { font-size: 0.875rem; }
       .breadcrumb-picker--chapters .breadcrumb-panel { right: 0; left: auto; }
       .breadcrumb-panel { max-height: min(65vh, 480px); }
     }
@@ -469,6 +469,154 @@
     .resource-actions a { white-space: normal; }
     @media (max-width: 760px) { ol:not(.breadcrumb-trail) { padding-left: 28px; } }
     @media (max-width: 480px) { .course-breadcrumb-nav .breadcrumb-home, .breadcrumb-picker > summary { min-height: 44px; } }
+
+    /* Additional accessibility safeguards. Preserve the course's original
+       instructional text, hierarchy, destinations, and default color palette. */
+    :root {
+      color-scheme: light dark;
+      --page: #fff;
+      --text: #282828;
+      --rule: #efefef;
+      --link: #7b2226;
+      --link-hover: #5e1418;
+      --nav-link: #6f1c21;
+      --nav-ink: #2a2929;
+      --nav-active: #f6e9ea;
+      --nav-hover: #f9f2f2;
+      --control-border: #767676;
+      --focus: #075a9c;
+      --focus-gap: #fff;
+      --focus-on-header: #fff;
+      --muted: #454545;
+      --breadcrumb-height: 0px;
+    }
+    html { scroll-padding-top: calc(var(--breadcrumb-height) + 1rem); scroll-padding-bottom: 1rem; }
+    body { color: var(--text); background: var(--page); overflow-wrap: anywhere; text-align: start; }
+    main, .course-footer { max-width: 52rem; margin-inline: auto; }
+    /* Limit prose measure even when the viewport is very wide. */
+    .course-section, .course-update-announcement, .course-footer p { max-inline-size: 66ch; }
+    .reading-block p { line-height: 1.65; }
+    .reading-block p + p, .reading-block ul + p, .reading-block ol + p { margin-block-start: 2.5em; }
+    .reading-block p + ul, .reading-block p + ol { margin-block-start: 1em; }
+    .reading-block li { line-height: 1.75; }
+    .course-header h1, .course-header .subtitle, .page-title,
+    .reading-block h3, .reading-block h4 { overflow-wrap: anywhere; line-height: 1.5; }
+    .course-header { background-color: #942a2c; color: #fff; }
+    .resource-download { color: var(--link); text-decoration-thickness: max(1px, .08em); }
+    .resource-download:hover { color: var(--link-hover); text-decoration-thickness: max(2px, .12em); }
+    .resource-unavailable-status { color: var(--muted); }
+    .resource-actions { display: inline-flex; max-inline-size: 100%; vertical-align: middle; }
+    .resource-actions a, .course-footer a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      max-inline-size: 100%;
+      padding: .25em .25em;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      vertical-align: middle;
+    }
+    .skip-link {
+      display: flex; align-items: center; min-block-size: 44px; min-inline-size: 44px;
+      max-inline-size: calc(100% - 24px);
+      top: 12px; transform: translateY(calc(-100% - 24px));
+      background: var(--page); color: var(--text); border-color: var(--focus);
+    }
+    .skip-link:focus, .skip-link:focus-visible { transform: none; }
+    .course-breadcrumb-nav, .course-footer { background: var(--page); border-color: var(--control-border); }
+    .breadcrumb-home, .breadcrumb-home:hover { color: var(--nav-link); }
+    .breadcrumb-separator { color: var(--muted); }
+    .breadcrumb-picker { position: static; }
+    .breadcrumb-picker > summary {
+      min-block-size: 44px; min-inline-size: 44px;
+      color: var(--nav-ink); background: var(--page); border-color: var(--control-border);
+      max-inline-size: 100%;
+    }
+    .breadcrumb-picker > summary:hover, .breadcrumb-picker[open] > summary {
+      color: var(--nav-link); background: var(--nav-hover); border-color: var(--nav-link);
+    }
+    .breadcrumb-caret { color: var(--nav-link); }
+    .breadcrumb-panel, .breadcrumb-picker--chapters .breadcrumb-panel {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: max(12px, min(var(--picker-left, 5.25%), calc(100% - min(470px, 100% - 24px) - 12px)));
+      right: auto;
+      width: min(470px, calc(100% - 24px));
+      max-height: min(64vh, 530px, calc(100vh - var(--breadcrumb-bottom, 70px) - 12px));
+      max-height: min(64dvh, 530px, calc(100dvh - var(--breadcrumb-bottom, 70px) - 12px));
+      background: var(--page); border-color: var(--control-border);
+      overflow: auto; scroll-padding: 8px;
+    }
+    .breadcrumb-panel .breadcrumb-links a {
+      min-block-size: 44px; min-inline-size: 44px;
+      color: var(--nav-ink);
+    }
+    .breadcrumb-panel .breadcrumb-links a:hover,
+    .breadcrumb-panel .breadcrumb-links a:focus-visible,
+    .breadcrumb-panel .breadcrumb-links a[aria-current='location'] {
+      color: var(--nav-link); background: var(--nav-active); text-decoration: underline;
+    }
+    .breadcrumb-panel .breadcrumb-links a[aria-current='location'] { font-weight: 700; }
+    .breadcrumb-group-heading { color: var(--nav-link); }
+    .course-breadcrumb-nav .breadcrumb-home { min-block-size: 44px; min-inline-size: 44px; }
+    a:focus, summary:focus, .skip-link:focus-visible,
+    .course-breadcrumb-nav a:focus, .course-breadcrumb-nav summary:focus,
+    .resource-download:focus, .page-title:focus, .chapter-heading:focus,
+    .reading-block li[id^="chapter-"]:focus,
+    #main-content:focus > .course-update-announcement {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 2px var(--focus-gap);
+    }
+    #course-top:focus { outline: 3px solid var(--focus-on-header); outline-offset: -6px; }
+    #main-content:focus { outline: none; }
+    /* At high zoom and low viewport heights, keep navigation in normal flow
+       so neither the bar nor a dropdown can cover focused page content. */
+    @media (max-width: 480px), (max-height: 520px) {
+      .course-breadcrumb-nav { position: static; }
+      .breadcrumb-picker-item { flex: 1 1 100%; }
+      .breadcrumb-panel, .breadcrumb-picker--chapters .breadcrumb-panel {
+        position: static; width: 100%; max-width: 100%; max-height: none;
+        margin-top: .5rem; overflow: visible; box-shadow: none;
+      }
+    }
+    .course-breadcrumb-nav.nav-in-flow { position: static; }
+    .nav-in-flow .breadcrumb-picker-item { flex: 1 1 100%; }
+    .nav-in-flow .breadcrumb-panel { position: static; width: 100%; max-width: 100%; max-height: none; margin-top: .5rem; overflow: visible; box-shadow: none; }
+    @media (min-width: 481px) and (max-width: 760px) {
+      .breadcrumb-panel, .breadcrumb-picker--chapters .breadcrumb-panel { left: 12px; right: 12px; width: auto; }
+    }
+    @media (max-width: 760px) {
+      main, .course-footer { max-inline-size: 100%; }
+      ul, ol:not(.breadcrumb-trail) { padding-inline-start: 1.4em; padding-inline-end: 0; }
+      .resource-actions { margin-inline-start: .35em; margin-inline-end: 0; }
+    }
+    /* Use the visitor's preferred color scheme; system high-contrast colors
+       remain available through normal forced-color behavior. */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #171717; --text: #f5f5f5; --rule: #555;
+        --link: #ffc4c7; --link-hover: #ffdfdf; --nav-link: #ffc4c7;
+        --nav-ink: #f5f5f5; --nav-active: #422326; --nav-hover: #392225;
+        --control-border: #b4b4b4; --focus: #a8d9ff; --focus-gap: #171717;
+        --muted: #d0d0d0;
+      }
+    }
+    @media (forced-colors: active) {
+      :root { --page: Canvas; --text: CanvasText; --rule: CanvasText; --link: LinkText;
+        --link-hover: LinkText; --nav-link: LinkText; --nav-ink: CanvasText; --nav-active: Canvas;
+        --nav-hover: Canvas; --control-border: ButtonText; --focus: Highlight;
+        --focus-gap: Canvas; --focus-on-header: Highlight; --muted: CanvasText; }
+      .course-header { background: Canvas; color: CanvasText; border-bottom: 1px solid CanvasText; }
+      .breadcrumb-picker > summary { border: 2px solid ButtonText; }
+      .breadcrumb-panel .breadcrumb-links a { color: LinkText; }
+      .breadcrumb-panel .breadcrumb-links a[aria-current="location"] { border: 2px solid CanvasText; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
 </style>
 </head>
 <body>
@@ -477,9 +625,9 @@
 <h1>Coaching Golf Principles</h1>
 <p class="subtitle">Course Materials</p>
 </header><nav aria-label="Course breadcrumb navigation" class="course-breadcrumb-nav"><ol class="breadcrumb-trail">
-<li><a aria-label="Return to top of course materials" class="breadcrumb-home" href="#course-top"><span class="breadcrumb-home-desktop">Course Materials</span><span class="breadcrumb-home-mobile">Top</span></a></li>
+<li><a class="breadcrumb-home" href="#course-top"><span class="breadcrumb-home-desktop">Course Materials</span><span class="breadcrumb-home-mobile">Top</span><span class="visually-hidden"> — return to top of course materials</span></a></li>
 <li aria-hidden="true" class="breadcrumb-separator">›</li>
-<li class="breadcrumb-picker-item"><details aria-label="Navigate to course section" class="breadcrumb-picker" id="jump-to-section"><summary><span class="visually-hidden">Choose course section. Current section: </span><span id="breadcrumb-current-section">Developing Your Golf Program</span><span aria-hidden="true" class="breadcrumb-caret">▾</span></summary><div class="breadcrumb-panel breadcrumb-panel--sections"><ul class="breadcrumb-links">
+<li class="breadcrumb-picker-item"><details aria-label="Navigate to course section" class="breadcrumb-picker" id="jump-to-section"><summary><span id="breadcrumb-current-section">Developing Your Golf Program</span><span class="visually-hidden"> — choose course section</span><span aria-hidden="true" class="breadcrumb-caret">▾</span></summary><div class="breadcrumb-panel breadcrumb-panel--sections"><ul class="breadcrumb-links">
 <li><a href="#part-1">Developing Your Golf Program</a></li>
 <li><a href="#part-2">Evaluating Technical and Tactical Skills</a></li>
 <li><a href="#part-3">Hitting the Ball</a></li>
@@ -495,7 +643,7 @@
 </ol></nav>
 <main id="main-content" tabindex="-1"><p class="course-update-announcement">The <cite>Successful Coaching</cite> reading assignments were updated to the Fifth Edition page numbers in December 2026.</p>
 <section aria-labelledby="part-1" class="course-section"><h2 class="page-title" id="part-1" tabindex="-1">Developing Your Golf Program</h2>
-<section aria-labelledby="reading-1" class="reading-block required-reading"><h3 id="reading-1">Required Reading</h3>
+<section aria-labelledby="part-1 reading-1" class="reading-block required-reading"><h3 id="reading-1">Required Reading</h3>
 <ol>
 <li>Chapter 2, Communicating Your Approach (pp. 11-17), in <cite>Coaching Golf Successfully</cite>
 </li>
@@ -513,7 +661,7 @@
 <li>Identify the primary components of physical and mental conditioning programs.</li>
 <li>Determine how to correct common errors in swing mechanics.</li>
 </ul>
-</div></section><section aria-labelledby="reading-2" class="reading-block optional-reading"><h3 id="reading-2">Optional Reading</h3>
+</div></section><section aria-labelledby="part-1 reading-2" class="reading-block optional-reading"><h3 id="reading-2">Optional Reading</h3>
 <p>We recommend that you review chapter 9, The Games Approach (pp. 135-147), in <cite>Successful Coaching, Fifth Edition.</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -526,7 +674,7 @@
 <li>Explain the elements of the tactical triangle.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-2" class="course-section"><h2 class="page-title" id="part-2" tabindex="-1">Evaluating Technical and Tactical Skills</h2>
-<section aria-labelledby="reading-3" class="reading-block required-reading"><h3 id="reading-3">Required Reading</h3>
+<section aria-labelledby="part-2 reading-3" class="reading-block required-reading"><h3 id="reading-3">Required Reading</h3>
 <ol>
 <li>
 Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEvaluation.pdf" download="" class="resource-download" aria-label="Download (PDF): Guidelines for Evaluation">Download (PDF)</a></span>
@@ -542,7 +690,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Evaluate your players based on their performance.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-3" class="course-section"><h2 class="page-title" id="part-3" tabindex="-1">Hitting the Ball</h2>
-<section aria-labelledby="reading-4" class="reading-block required-reading"><h3 id="reading-4">Required Reading</h3>
+<section aria-labelledby="part-3 reading-4" class="reading-block required-reading"><h3 id="reading-4">Required Reading</h3>
 <p>Chapter 8, Teaching by Incremental Learning (pp. 109-117), in <cite>Coaching Golf Successfully</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -556,7 +704,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Describe the address routine.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-4" class="course-section"><h2 class="page-title" id="part-4" tabindex="-1">Putting</h2>
-<section aria-labelledby="reading-5" class="reading-block required-reading"><h3 id="reading-5">Required Reading</h3>
+<section aria-labelledby="part-4 reading-5" class="reading-block required-reading"><h3 id="reading-5">Required Reading</h3>
 <p>Chapter 9, Putting (pp. 119-124), in <cite>Coaching Golf Successfully</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -567,7 +715,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Explain the steps for executing the putt.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-5" class="course-section"><h2 class="page-title" id="part-5" tabindex="-1">Chipping and Pitching</h2>
-<section aria-labelledby="reading-6" class="reading-block required-reading"><h3 id="reading-6">Required Reading</h3>
+<section aria-labelledby="part-5 reading-6" class="reading-block required-reading"><h3 id="reading-6">Required Reading</h3>
 <ol>
 <li>Chapter 10, Chipping (pp. 125-126), in <cite>Coaching Golf Successfully</cite>
 </li>
@@ -582,7 +730,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Describe how to hit the high-lofting pitch.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-6" class="course-section"><h2 class="page-title" id="part-6" tabindex="-1">Maximizing the Full Swing</h2>
-<section aria-labelledby="reading-7" class="reading-block required-reading"><h3 id="reading-7">Required Reading</h3>
+<section aria-labelledby="part-6 reading-7" class="reading-block required-reading"><h3 id="reading-7">Required Reading</h3>
 <p>Chapter 12, Maximizing the Full Swing (pp. 131-140), in <cite>Coaching Golf Successfully</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -594,7 +742,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Use drills and skill challenges for practicing the full swing.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-7" class="course-section"><h2 class="page-title" id="part-7" tabindex="-1">Escaping From the Sand</h2>
-<section aria-labelledby="reading-8" class="reading-block required-reading"><h3 id="reading-8">Required Reading</h3>
+<section aria-labelledby="part-7 reading-8" class="reading-block required-reading"><h3 id="reading-8">Required Reading</h3>
 <ol>
 <li>Chapter 13, Escaping From the Sand (pp. 141-144), in <cite>Coaching Golf Successfully</cite>
 </li>
@@ -605,7 +753,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Describe how to hit a sand shot from various lies.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-8" class="course-section"><h2 class="page-title" id="part-8" tabindex="-1">Season Plans</h2>
-<section aria-labelledby="reading-9" class="reading-block required-reading"><h3 id="reading-9">Required Reading</h3>
+<section aria-labelledby="part-8 reading-9" class="reading-block required-reading"><h3 id="reading-9">Required Reading</h3>
 <p>Chapter 5, Planning for the Season (pp. 39-50), in <cite>Coaching Golf Successfully</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -616,7 +764,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Track team and individual goals.</li>
 <li>Explain the behavior standards expected of your players.</li>
 </ul>
-</div></section><section aria-labelledby="reading-10" class="reading-block optional-reading"><h3 id="reading-10">Optional Reading</h3>
+</div></section><section aria-labelledby="part-8 reading-10" class="reading-block optional-reading"><h3 id="reading-10">Optional Reading</h3>
 <p>We recommend that you review chapter 12, Planning for Teaching (pp. 187-204), in <cite>Successful Coaching, Fifth Edition.</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -626,7 +774,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Prepare instructional plans for each practice.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-9" class="course-section"><h2 class="page-title" id="part-9" tabindex="-1">Practice Plans</h2>
-<section aria-labelledby="reading-11" class="reading-block required-reading"><h3 id="reading-11">Required Reading</h3>
+<section aria-labelledby="part-9 reading-11" class="reading-block required-reading"><h3 id="reading-11">Required Reading</h3>
 <ol>
 <li>Chapter 6, Selecting Lesson Plans (pp. 51-96), in <cite>Coaching Golf Successfully</cite>
 </li>
@@ -644,7 +792,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Determine how golfers in each stage of golfing ability should practice.</li>
 <li>Determine what golfers in each stage of golfing ability should practice.</li>
 </ul>
-</div></section><section aria-labelledby="reading-12" class="reading-block optional-reading"><h3 id="reading-12">Optional Reading</h3>
+</div></section><section aria-labelledby="part-9 reading-12" class="reading-block optional-reading"><h3 id="reading-12">Optional Reading</h3>
 <p>If you haven’t already, we recommend that you review chapter 12, Planning for Teaching (pp. 187-204), in <cite>Successful Coaching, Fifth Edition</cite>
 </p>
 <h4 class="subsection-heading objectives-heading">Learning Objectives</h4>
@@ -654,7 +802,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Prepare instructional plans for each practice.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-10" class="course-section"><h2 class="page-title" id="part-10" tabindex="-1">Before and After the Competition</h2>
-<section aria-labelledby="reading-13" class="reading-block required-reading"><h3 id="reading-13">Required Reading</h3>
+<section aria-labelledby="part-10 reading-13" class="reading-block required-reading"><h3 id="reading-13">Required Reading</h3>
 <ol>
 <li>Chapter 14, Preparing for Matches (pp. 147-152), in <cite>Coaching Golf Successfully</cite>
 </li>
@@ -668,7 +816,7 @@ Guidelines for Evaluation<span class="resource-actions"><a href="GuidelinesforEv
 <li>Ensure that your players comply with etiquette and sportsmanship standards and with the rules while playing matches.</li>
 <li>Describe approaches for teaching your players mental preparation.</li>
 </ul>
-</div></section><section aria-labelledby="reading-14" class="reading-block optional-reading"><h3 id="reading-14">Optional Reading</h3>
+</div></section><section aria-labelledby="part-10 reading-14" class="reading-block optional-reading"><h3 id="reading-14">Optional Reading</h3>
 <p>We recommend that you review the following:</p>
 <ol>
 <li>
@@ -695,14 +843,14 @@ Team Building and Motivation<span class="resource-actions"><a href="TeamBuilding
 <li>Explain how to teach tactical skills.</li>
 </ul>
 </div></section></section><section aria-labelledby="part-11" class="course-section"><h2 class="page-title" id="part-11" tabindex="-1">Practicum Exercises</h2>
-<section aria-labelledby="reading-15" class="reading-block practicum-block"><h3 id="reading-15">Practicum 1</h3>
+<section aria-labelledby="part-11 reading-15" class="reading-block practicum-block"><h3 id="reading-15">Practicum 1</h3>
 <p>Develop and record the following items before you begin your next sport season:</p>
 <ul>
 <li>Your personal coaching philosophy</li>
 <li>A mission statement for your sport program</li>
 <li>Athlete code of conduct</li>
 </ul>
-<p>You should evaluate your philosophy, mission statement, and athlete code of conduct each year. If necessary, make adjustments to meet the specific needs and circumstances of your sport program.</p></section><section aria-labelledby="reading-16" class="reading-block practicum-block"><h3 id="reading-16">Practicum 2</h3>
+<p>You should evaluate your philosophy, mission statement, and athlete code of conduct each year. If necessary, make adjustments to meet the specific needs and circumstances of your sport program.</p></section><section aria-labelledby="part-11 reading-16" class="reading-block practicum-block"><h3 id="reading-16">Practicum 2</h3>
 <p>Develop an annual plan that includes the following:</p>
 <ul>
 <li>Calendar on which you list out-of-season activities, preseason activities, in-season plans, and postseason plans</li>
@@ -713,7 +861,7 @@ Team Building and Motivation<span class="resource-actions"><a href="TeamBuilding
 <li>Parent-player meetings</li>
 </ul>
 <p>This 
-plan should become a checklist that guides your program throughout the entire year.</p></section><section aria-labelledby="reading-17" class="reading-block practicum-block"><h3 id="reading-17">Practicum 3</h3>
+plan should become a checklist that guides your program throughout the entire year.</p></section><section aria-labelledby="part-11 reading-17" class="reading-block practicum-block"><h3 id="reading-17">Practicum 3</h3>
 <p>Select a skill that you'll teach your athletes early in the season. Then write down</p>
 <ul>
 <li>a description of the skill,</li>
@@ -722,7 +870,7 @@ plan should become a checklist that guides your program throughout the entire ye
 <li>how you'll teach the skill, and</li>
 <li>the drills you'll use to practice the skill.</li>
 </ul>
-<p>Once your season begins and you've included this skill in a practice plan, evaluate the effectiveness of your plan and make the necessary adjustments that will enhance the learning experience of your athletes.</p></section><section aria-labelledby="reading-18" class="reading-block practicum-block"><h3 id="reading-18">Practicum 4</h3>
+<p>Once your season begins and you've included this skill in a practice plan, evaluate the effectiveness of your plan and make the necessary adjustments that will enhance the learning experience of your athletes.</p></section><section aria-labelledby="part-11 reading-18" class="reading-block practicum-block"><h3 id="reading-18">Practicum 4</h3>
 <p>Develop two complete practice plans that include the following:</p>
 <ul>
 <li>Preseason practice plan<ul>
@@ -742,14 +890,14 @@ plan should become a checklist that guides your program throughout the entire ye
 </ul>
 </li>
 </ul>
-<p>Preseason practice plans should be based on the season plan you developed during the off-season. An in-season practice plan should be based on the adjustments you need to make from your last match and the scouting report for the next course you'll play.</p></section><section aria-labelledby="reading-19" class="reading-block practicum-block"><h3 id="reading-19">Practicum 5</h3>
+<p>Preseason practice plans should be based on the season plan you developed during the off-season. An in-season practice plan should be based on the adjustments you need to make from your last match and the scouting report for the next course you'll play.</p></section><section aria-labelledby="part-11 reading-19" class="reading-block practicum-block"><h3 id="reading-19">Practicum 5</h3>
 <p>Develop an agenda for your preseason player-parent meeting. Create the following handouts:</p>
 <ul>
 <li>Team rules</li>
 <li>Player-parent contract</li>
 <li>In-season hydration guide</li>
 </ul>
-<p>Include any additional handouts that you would distribute during your first meeting with your players and their parents.</p></section><section aria-labelledby="reading-20" class="reading-block practicum-block"><h3 id="reading-20">Practicum 6</h3>
+<p>Include any additional handouts that you would distribute during your first meeting with your players and their parents.</p></section><section aria-labelledby="part-11 reading-20" class="reading-block practicum-block"><h3 id="reading-20">Practicum 6</h3>
 <p>Describe the building blocks of a successful sport program. Consider the following:</p>
 <ul>
 <li>Surround yourself with good people</li>
@@ -762,7 +910,7 @@ promotion</li>
 <li>Team rules</li>
 <li>Developing champions on and off the course</li>
 </ul>
-<p>Expand on these building blocks of a successful program, or create your own.</p></section><section aria-labelledby="reading-21" class="reading-block practicum-block"><h3 id="reading-21">Practicum 7</h3>
+<p>Expand on these building blocks of a successful program, or create your own.</p></section><section aria-labelledby="part-11 reading-21" class="reading-block practicum-block"><h3 id="reading-21">Practicum 7</h3>
 <p>Research the rules and regulations that apply to athletes in your sport. Include state as well as local policies. 
 
 The following are some areas to look into as you begin. As you research the regulations in these areas, you'll probably want to expand and add additional items:</p>
@@ -771,7 +919,7 @@ The following are some areas to look into as you begin. As you research the regu
 <li>Health and immunization records</li>
 <li>Off-season participation</li>
 <li>Transfer rules</li>
-</ul></section><section aria-labelledby="reading-22" class="reading-block practicum-block"><h3 id="reading-22">Practicum 8</h3>
+</ul></section><section aria-labelledby="part-11 reading-22" class="reading-block practicum-block"><h3 id="reading-22">Practicum 8</h3>
 <p>Develop a plan to include positive parent involvement in your program:</p>
 <ul>
 <li>Awards</li>
@@ -781,7 +929,7 @@ The following are some areas to look into as you begin. As you research the regu
 <li>Team meals</li>
 <li>Transportation</li>
 </ul>
-<p>Expand on these ideas or create your own plans to involve your parents in a positive way.</p></section><section aria-labelledby="reading-23" class="reading-block practicum-block"><h3 id="reading-23">Practicum 9</h3>
+<p>Expand on these ideas or create your own plans to involve your parents in a positive way.</p></section><section aria-labelledby="part-11 reading-23" class="reading-block practicum-block"><h3 id="reading-23">Practicum 9</h3>
 <p>Develop a facilities checklist to ensure you're providing a safe practice and game environment for your athletes:</p>
 <ul>
 <li>Gymnasium</li>
@@ -790,7 +938,7 @@ The following are some areas to look into as you begin. As you research the regu
 <li>Pool</li>
 <li>Track</li>
 </ul>
-<p>Create a checklist for each of the facilities or areas that pertain to your sport.</p></section><section aria-labelledby="reading-24" class="reading-block practicum-block"><h3 id="reading-24">Practicum 10</h3>
+<p>Create a checklist for each of the facilities or areas that pertain to your sport.</p></section><section aria-labelledby="part-11 reading-24" class="reading-block practicum-block"><h3 id="reading-24">Practicum 10</h3>
 <p>Write up season summaries and program evaluations.</p>
 <p>For record-keeping purposes, it's very important 
 to have a season summary and evaluation on file in the athletic office. Develop an outline of items to include in your summary:</p>
@@ -802,7 +950,7 @@ to have a season summary and evaluation on file in the athletic office. Develop 
 <li>Program weaknesses</li>
 </ul>
 <p>Expand on these ideas and add your own summary and evaluation items.</p></section></section></main>
-<footer aria-label="Copyright and support" class="course-footer"><p>Download the <a href="CoachingGolfPrinciples-copyright.docx" class="resource-download" download="CoachingGolfPrinciples-copyright.docx">Copyright and Support document</a>.
+<footer aria-label="Copyright and support" class="course-footer"><p>Download the <a href="CoachingGolfPrinciples-copyright.docx" class="resource-download" download="CoachingGolfPrinciples-copyright.docx" aria-label="Copyright and Support document (Word download)">Copyright and Support document</a>.
                 </p></footer>
 <script>
 (() => {
@@ -813,29 +961,45 @@ to have a season summary and evaluation on file in the athletic office. Develop 
   const partHeads = Array.from(document.querySelectorAll('.course-section > h2.page-title'));
   const partIndicator = document.getElementById('breadcrumb-current-section');
   if (!partHeads.length || !partIndicator) return;
+  const root = document.documentElement;
   let scheduled = false;
+  const isSticky = () => getComputedStyle(nav).position === 'sticky';
+  const closeMenus = () => menus.forEach(menu => { menu.open = false; });
 
   function updateNavHeight() {
-    document.documentElement.style.setProperty('--breadcrumb-height', nav.offsetHeight + 'px');
-    document.documentElement.style.setProperty('--breadcrumb-bottom', Math.ceil(nav.getBoundingClientRect().bottom + 7) + 'px');
+    const sticky = isSticky();
+    const rect = nav.getBoundingClientRect();
+    root.style.setProperty('--breadcrumb-height', (sticky ? nav.offsetHeight : 0) + 'px');
+    root.style.setProperty('--breadcrumb-bottom', Math.max(0, Math.ceil(rect.bottom + 4)) + 'px');
+    if (menus[0]) {
+      root.style.setProperty('--picker-left', Math.max(12, menus[0].getBoundingClientRect().left - rect.left) + 'px');
+    }
+  }
+  function applyNavMode() {
+    // Very large text may create a tall bar even at a wide viewport.
+    // Evaluate the closed bar only; the expanded in-flow menu is intentionally tall.
+    if (menus.some(menu => menu.open)) return;
+    nav.classList.remove('nav-in-flow');
+    if (isSticky() && nav.offsetHeight > window.innerHeight / 3) nav.classList.add('nav-in-flow');
   }
   function currentPart() {
-    const threshold = nav.getBoundingClientRect().bottom + 24;
+    const threshold = (isSticky() ? Math.max(0, nav.getBoundingClientRect().bottom) : 0) + 24;
     let index = 0;
     partHeads.forEach((heading, i) => {
       if (heading.getBoundingClientRect().top <= threshold) index = i;
     });
-    if (window.scrollY > 0 && Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 1) return partHeads.length - 1;
+    if (window.scrollY > 0 && Math.ceil(window.scrollY + window.innerHeight) >= root.scrollHeight - 1) return partHeads.length - 1;
     return index;
   }
   function updatePartIndicator() {
     const index = currentPart();
-    partIndicator.textContent = partHeads[index].textContent.trim();
+    const label = partHeads[index].textContent.trim();
+    if (partIndicator.textContent !== label) partIndicator.textContent = label;
     const activeId = partHeads[index].id;
     nav.querySelectorAll('#jump-to-section .breadcrumb-links a').forEach(a => {
       if (a.getAttribute('href') === '#' + activeId) {
-        a.setAttribute('aria-current','location');
-      } else {
+        if (a.getAttribute('aria-current') !== 'location') a.setAttribute('aria-current','location');
+      } else if (a.hasAttribute('aria-current')) {
         a.removeAttribute('aria-current');
       }
     });
@@ -845,53 +1009,69 @@ to have a season summary and evaluation on file in the athletic office. Develop 
     scheduled = true;
     requestAnimationFrame(() => {
       scheduled = false;
+      if (!menus.some(menu => menu.open)) updatePartIndicator();
+      applyNavMode();
       updateNavHeight();
-      updatePartIndicator();
     });
+  }
+  function revealFocus(target) {
+    if (!target || !isSticky() || nav.contains(target) || target.classList.contains('skip-link')) return;
+    const focusRect = target.getBoundingClientRect();
+    const barBottom = Math.max(0, nav.getBoundingClientRect().bottom);
+    if (focusRect.top < barBottom + 8 || focusRect.bottom > window.innerHeight - 8) {
+      target.scrollIntoView({block: 'start', inline: 'nearest', behavior: 'instant'});
+    }
   }
   menus.forEach(menu => {
     menu.addEventListener('toggle', () => {
       if (menu.open) menus.forEach(other => { if (other !== menu) other.open = false; });
-    });
-  });
-  nav.querySelectorAll('.breadcrumb-panel a[href^="#"]').forEach(a => {
-    a.addEventListener('click', () => {
-      menus.forEach(menu => { menu.open = false; });
-      const target = document.getElementById(a.getAttribute('href').slice(1));
-      if (target) {
-        partIndicator.textContent = target.textContent.trim();
-        updateNavHeight();
-      }
-      if (target) {
-        // Let native hash navigation scroll the target; focus it for screen readers.
-        requestAnimationFrame(() => target.focus({preventScroll: true}));
-      }
       scheduleUpdate();
     });
   });
-  document.addEventListener('click', event => {
-    if (!nav.contains(event.target)) menus.forEach(menu => { menu.open = false; });
+  // Preserve normal fragment links, history and native no-script behavior.
+  document.querySelectorAll('.skip-link, .breadcrumb-home, .breadcrumb-panel a[href^="#"]').forEach(a => {
+    a.addEventListener('click', event => {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      const target = document.getElementById(a.getAttribute('href').slice(1));
+      if (!target) return;
+      closeMenus();
+      if (partHeads.includes(target)) partIndicator.textContent = target.textContent.trim();
+      applyNavMode();
+      updateNavHeight();
+      requestAnimationFrame(() => {
+        target.focus({preventScroll: true});
+        updateNavHeight();
+        target.scrollIntoView({block: 'start', inline: 'nearest', behavior: 'instant'});
+        scheduleUpdate();
+      });
+    });
   });
-  // Dismiss any open popup as soon as keyboard focus moves outside navigation.
-  // This avoids a popup concealing a newly focused control underneath it.
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target)) closeMenus();
+  });
   document.addEventListener('focusin', event => {
     if (!nav.contains(event.target)) {
-      menus.forEach(menu => { menu.open = false; });
+      closeMenus();
+      requestAnimationFrame(() => {
+        if (document.activeElement === event.target && event.target.matches('a[href], button, summary')) revealFocus(event.target);
+      });
     }
   });
   nav.addEventListener('keydown', event => {
-    if (event.key === 'Escape') {
-      const open = menus.find(menu => menu.open);
-      if (open) {
-        open.open = false;
-        open.querySelector('summary').focus();
-        event.preventDefault();
-      }
+    if (event.key !== 'Escape') return;
+    const open = menus.find(menu => menu.open);
+    if (open) {
+      open.open = false;
+      open.querySelector('summary').focus();
+      event.preventDefault();
     }
   });
-  window.addEventListener('scroll', scheduleUpdate, {passive:true});
+  window.addEventListener('scroll', scheduleUpdate, {passive: true});
   window.addEventListener('resize', scheduleUpdate);
   window.addEventListener('hashchange', scheduleUpdate);
+  if (typeof ResizeObserver === 'function') new ResizeObserver(scheduleUpdate).observe(nav);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleUpdate);
+  applyNavMode();
   updateNavHeight();
   updatePartIndicator();
 })();
